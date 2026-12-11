@@ -1,15 +1,15 @@
 [
   {
-    "label": "Financing Calc",
+    "label": "Financing Calculator",
     "url": "/solar-financing-calculator/",
-    "icon": "☀️",
+    "icon": "💵",
     "match": [
       "financing"
     ],
     "desc": "Compare loan, lease, and cash options to finance your solar system."
   },
   {
-    "label": "Savings Calc",
+    "label": "Savings Calculator",
     "url": "/solar-savings-calculator/",
     "icon": "☀️",
     "match": [
